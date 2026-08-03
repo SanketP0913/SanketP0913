@@ -24,7 +24,7 @@ I'm working through a set of end-to-end case studies (churn and retention econom
 
 | Project | Problem | Stack | Status |
 |---|---|---|---|
-| [Customer Churn & Retention Value Platform](#) | Predict churn risk + revenue at risk for a subscription business | Python, SQL, XGBoost, SHAP | In progress |
+| [Customer Churn & Retention Value Platform](https://github.com/SanketP0913/churn-retention-analytics) | Predict churn risk + revenue at risk for a subscription business | Python, SQL, XGBoost, SHAP | ✅ Complete |
 | [Demand Forecasting](#) | Forecast product-level demand for inventory planning | Python, LightGBM, Prophet | Planned |
 | [Fraud/Anomaly Detection API](#) | Real-time transaction risk scoring | FastAPI, Docker, MLflow | Planned |
 | [Marketing Attribution & A/B Testing Engine](#) | Measure true incremental impact of campaigns | SQL, causal inference, statistics | Planned |
