@@ -27,8 +27,7 @@ I'm working through a set of end-to-end case studies (churn and retention econom
 | [Customer Churn & Retention Value Platform](https://github.com/SanketP0913/churn-retention-analytics) | Predict churn risk + revenue at risk for a subscription business | Python, SQL, XGBoost, SHAP | ✅ Complete |
 | [Demand Forecasting](#) | Forecast product-level demand for inventory planning | Python, LightGBM, Prophet | Planned |
 | [Fraud/Anomaly Detection API](#) | Real-time transaction risk scoring | FastAPI, Docker, MLflow | Planned |
-| [Marketing Attribution & A/B Testing Engine](#) | Measure true incremental impact of campaigns | SQL, causal inference, statistics | Planned |
-| [RAG Document Analytics Assistant](#) | Q&A over a company's internal documents | LLMs, vector DB, FastAPI | Planned |
+| [Marketing Attribution & A/B Testing Engine](https://github.com/SanketP0913/marketing-attribution-ab-testing) | Measure true incremental campaign impact via A/B testing and propensity score matching | Python, statsmodels, scikit-learn, causal inference | ✅ Complete |
 
 ---
 
